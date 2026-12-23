@@ -74,7 +74,7 @@ To make it your default theme, add this to `settings.json`:
 
 ## Credits
 
-The original colorscheme is © [xero](https://x-e.ro), released under CC0 1.0. Ports to other
+The original colorscheme is © [xero](https://github.com/xero), released under CC0 1.0. Ports to other
 apps are listed in the [miasma.nvim extras](https://github.com/xero/miasma.nvim/tree/main/extras).
 
 ## License
